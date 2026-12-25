@@ -1,3 +1,4 @@
+google.com, pub-7832217523998263, DIRECT, f08c47fec0942fa0
 vidazoo.com, 6a3384a48eca8f6ddad62520, RESELLER, b6ada874b4d7d0b2
 bid-matrix.com, f2c71a45ea149366, RESELLER
 spinx.biz, 1373698903, RESELLER, 9f2711e9aaa9f992
